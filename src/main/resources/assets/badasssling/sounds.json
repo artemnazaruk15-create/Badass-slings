@@ -1,0 +1,39 @@
+{
+  "spin": {
+    "category": "player",
+    "sounds": [
+      "badasssling:blow",
+      "badasssling:blow1"
+    ]
+  },
+  "shot": {
+    "category": "player",
+    "sounds": [
+      "badasssling:shot"
+    ]
+  },
+  "grenade_break": {
+    "category": "neutral",
+    "sounds": [
+      "badasssling:breakingclaygrenade"
+    ]
+  },
+  "fuse": {
+    "category": "neutral",
+    "sounds": [
+      "badasssling:grenadefizzle"
+    ]
+  },
+  "bounce": {
+    "category": "neutral",
+    "sounds": [
+      "badasssling:hits_ground"
+    ]
+  },
+  "bees": {
+    "category": "hostile",
+    "sounds": [
+      "badasssling:angrybees"
+    ]
+  }
+}

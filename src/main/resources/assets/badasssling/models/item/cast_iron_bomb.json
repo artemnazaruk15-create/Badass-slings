@@ -1,0 +1,21 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "badasssling:items/cast_iron_grenade"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "badasssling:lit": 1
+      },
+      "model": "badasssling:item/cast_iron_bomb_ign1"
+    },
+    {
+      "predicate": {
+        "badasssling:lit": 1,
+        "badasssling:flame": 1
+      },
+      "model": "badasssling:item/cast_iron_bomb_ign2"
+    }
+  ]
+}
